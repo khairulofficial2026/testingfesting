@@ -757,7 +757,14 @@ function refreshCertAdmin(){
   const classes = [...new Set(allRows.map(r => r["class"]).filter(Boolean))].filter(c => certClassLabel(c));
   const prev = sel.value;
   sel.innerHTML = classes.length ? classes.map(c => `<option value="${c}">${c}</option>`).join("")
-                                 : `<option value="">এই মুহূর্তে কোনো ক্লাস চালু নেই</option>`;
+                                 : `<option value="">⚠️ কোনো ক্লাস মিলছে না</option>`;
+  const note = $("certStatusMsg");
+  if(note){
+    const all = [...new Set(allRows.map(r => r["class"]).filter(Boolean))];
+    if(!allRows.length) note.textContent = "⏳ শীটের ডেটা এখনো লোড হয়নি — একটু অপেক্ষা করে পেইজ রিফ্রেশ করুন।";
+    else if(!classes.length) note.textContent = "⚠️ config.js এর CERT_CLASSES এর সাথে শীটের ক্লাসের নাম মিলছে না। শীটে আছে: " + all.join(", ");
+    else note.textContent = "";
+  }
   if(prev && classes.includes(prev)) sel.value = prev;
   refreshCertStudents();
 }
@@ -771,6 +778,9 @@ function refreshCertStudents(){
 
 function certPrintAll(){
   const msg = $("certStatusMsg");
+  try{ certPrintAllInner(msg); }catch(err){ msg.textContent = "⚠️ সমস্যা হয়েছে: " + err.message; }
+}
+function certPrintAllInner(msg){
   const cls = $("certClassSelect").value, roll = $("certStudentSelect").value, type = $("certTypeSelect").value;
   if(!cls){ msg.textContent = "অনুগ্রহ করে শ্রেণী নির্বাচন করুন"; return; }
   let rows = certRowsFor(cls);
@@ -793,5 +803,6 @@ function certPrintAll(){
   setTimeout(() => window.print(), 400);
 }
 window.addEventListener("afterprint", () => { const st = document.getElementById("landscapeStyle"); if(st) st.remove(); });
-$("certClassSelect").addEventListener("change", refreshCertStudents);
-$("certPrintBtn").addEventListener("click", certPrintAll);
+if($("certClassSelect")) $("certClassSelect").addEventListener("change", refreshCertStudents);
+if($("certPrintBtn")) $("certPrintBtn").addEventListener("click", certPrintAll);
+else console.warn("portal.html পুরনো — প্রত্যয়নপত্রের অংশ নেই। নতুন portal.html বসান।");
