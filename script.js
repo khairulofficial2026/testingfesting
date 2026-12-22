@@ -759,7 +759,7 @@ function applyLanguage(){
   set("rollLabel", bn ? "রোল নম্বর" : "Roll Number");
   rollInput.placeholder = bn ? "যেমনঃ ২" : "e.g. 2";
   searchBtn.innerHTML = `<span class="icon">🔍</span> ${bn ? "ফলাফল দেখুন" : "View Result"}`;
-  viewRoutineBtn.innerHTML = `<span class="icon">📅</span> ${bn ? "পরীক্ষার রুটিন দেখুন" : "View Exam Routine"}`;
+  if(viewRoutineBtn) viewRoutineBtn.innerHTML = `<span class="icon">📅</span> ${bn ? "পরীক্ষার রুটিন দেখুন" : "View Exam Routine"}`;
   set("footerText", bn ? "© ২০২৬ সততা প্রি-ক্যাডেট স্কুল — সকল অধিকার সংরক্ষিত" : "© 2026 Sotota Pre-Cadet School — All rights reserved");
   set("devByText", bn ? "তৈরি করেছেন" : "Developed by");
   set("backBtn", bn ? "← আবার খুঁজুন" : "← Search again");
