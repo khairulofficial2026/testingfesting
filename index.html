@@ -397,13 +397,13 @@
       box-shadow: 0 3px 8px rgba(224, 71, 58, 0.3);
     }
 
-    .ticker-track { overflow: hidden; white-space: nowrap; width: 100%; }
+    .ticker-track { overflow: hidden; white-space: nowrap; width: 100%; display:flex; }
     .ticker-track span {
-      display: inline-block; padding-left: 100%;
-      animation: marquee 18s linear infinite;
+      display: inline-block; padding-right: 60px; flex-shrink:0;
+      animation: marquee 22s linear infinite; will-change: transform;
       font-size: 0.76rem; color: var(--notice-text); font-weight: 700;
     }
-    @keyframes marquee { 0% { transform: translate(0, 0); } 100% { transform: translate(-100%, 0); } }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
 
     /* ---------- section label ---------- */
     .section-label {
@@ -740,7 +740,7 @@
       <div class="home-ticker-top" id="notice">
         <div class="ticker-badge-sm">📢 নোটিশ</div>
         <div class="ticker-track">
-          <span>৩য় সেমিস্টার পরীক্ষার ফলাফল আগামী ২৬ ডিসেম্বর ২০২৬ তারিখে প্রকাশিত হবে। সততা প্রি-ক্যাডেট স্কুলে ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে। ভর্তির জন্য বিদ্যালয়ে যোগাযোগ করুন।</span>
+          <span>৩য় সেমিস্টার পরীক্ষার ফলাফল আগামী ২৬ ডিসেম্বর ২০২৬ তারিখে প্রকাশিত হবে। সততা প্রি-ক্যাডেট স্কুলে ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে। ভর্তির জন্য বিদ্যালয়ে যোগাযোগ করুন।</span><span>৩য় সেমিস্টার পরীক্ষার ফলাফল আগামী ২৬ ডিসেম্বর ২০২৬ তারিখে প্রকাশিত হবে। সততা প্রি-ক্যাডেট স্কুলে ২০২৭ শিক্ষাবর্ষে ভর্তি চলছে। ভর্তির জন্য বিদ্যালয়ে যোগাযোগ করুন।</span>
         </div>
       </div>
 
