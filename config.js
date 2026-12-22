@@ -78,7 +78,7 @@ const SCHOOL_LOGO = "logo.png";
 // ফলাফল প্রকাশ — false = শুধু এডমিন দেখতে পারবে (URL-এর শেষে #admin দিয়ে লগইন করে)
 //                  true  = সবাই রেজাল্ট দেখতে পারবে
 // ================================
-const RESULT_PUBLISHED = true;
+const RESULT_PUBLISHED = false;
 const RESULT_NOT_PUBLISHED_MSG = "⏳ ফলাফল এখনো প্রকাশিত হয়নি। প্রকাশের পর এখানে দেখতে পারবেন।";
 
 // ================================
