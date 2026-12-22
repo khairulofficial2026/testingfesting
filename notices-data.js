@@ -11,6 +11,6 @@
 // ================================
 
 const NOTICES = [
-  { title: "২য় সেমিস্টার পরীক্ষার রুটিন প্রকাশিত হয়েছে", date: "১৫ জুলাই, ২০২৬", file: "routine-2nd-semester.pdf" },
+  { title: "৩য় সেমিস্টার পরীক্ষার রুটিন প্রকাশিত হয়েছে", date: "১৫ জুলাই, ২০২৬", file: "routine-2nd-semester.pdf" },
   { title: "২০২৭ শিক্ষাবর্ষে ভর্তি বিজ্ঞপ্তি", date: "১০ জুলাই, ২০২৬", file: "admission-notice-2027.pdf" }
 ];
