@@ -2,13 +2,13 @@
 // Google Sheet "Publish to web" CSV লিংক (প্রতিটা ক্লাসের জন্য আলাদা শীট), কমা দিয়ে আলাদা করে
 // ================================
 const SHEET_CSV_URLS = [
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vQs8S_0kd7rYL-_vA_yCf0_Tl88x9IjtjATBpK1-WHb8hys3A4_p0BZj_7eB6e6KiTXYAd4zfanrnpZ/pub?gid=2086777979&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vTYu5wEFaXDrvsOdZTLtLap4MQ9eYi3JZNcrZP68cqCMBRW2qRMM8TkWTiCck6woohSxv-MfHiHzjdv/pub?gid=399415292&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vTaZA9p7P4mJbQj-NLY2eefxBVAzWTh50m3mOOILgWxTO4DYstLiqqDsu4RbpsPU6RkYAcilTlEhqU3/pub?gid=1979249842&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vTWJN1Sp7phF_v1EUyx22clg3dD9NRL74MALQiiq9lZ89P0FCE2yusVmw44KmWd5PYQ12iKz5gxpJ_w/pub?gid=537841788&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vT5m4cYtjKnRQi4Eu25ccWCxydQvBJGXZUr2cmwf27NF6YciMTo1KUUe115gxMBE825WxcuIjzpaMJe/pub?gid=522478306&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRL4AJ1NSGGoyFyaqFgnzMg0bHNiUrc206gbt6aKgf6KkPptVEwzG7N2RSVOnJb-AVtr5hbKJVc6k27/pub?gid=1685673872&single=true&output=csv",
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRiUSpxACED84yjreZ-5l_EJsfzcCeJMYu4hSYwOZD6WPhKasOGezkEH1oZTXtTZ8-XTSPJsunpQPlx/pub?gid=602281528&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vSAes0FVCOOuCHmNw6tOj28VJyO2zGgCoKarTwW-3XI8RpHmmge01kLuve-_IIWpiqL5A3Eqi21irNI/pub?gid=885591160&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vT4SPZgwsORn2vkwdvQhyimyH5XaepgESEbUPc7i-lNhOpZa8Ujbjaeayd8Rj-QmizNtpcMEwyhdR1l/pub?gid=1603257872&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vTnmGq6klJt-mFFI_q7ZYZB9oM5YErb8llJvLmSNgubikX7V2P0R-z-o1bXLvxpdMYLF1UXTv9G1OHz/pub?gid=1685913083&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vTQoUc6czcG0PedVgfPpmvtjpvFyjPM6sujggiq0YcOqRbo6NTIR7Kc4bbAo6gNXa1XEXnvPIOg7emW/pub?gid=2003078620&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vSHi8bc4vVnNmIgASFiKKHxnbD5t0WNm9uJ3MXfqYAZsaOwTm8ofDz6cuET82_5Hobw4e3ugE94M1Sq/pub?gid=435586775&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vTu34TE9peAId5HMhxGbndCf5k6HQ_7zF8sSTnrb1jY00neH3whw6Jsze51FRin5mzzmSXtqAK31JlZ/pub?gid=1086862920&single=true&output=csv",
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vTGDn83yEar5-C4QJUwHUiqZrmvEUunBfUTmLorqzVIvRxdSK-cd-_LyvCG-bgKxu9kdueYEIAEnouv/pub?gid=1217490240&single=true&output=csv",
 ];
 
 // ================================
@@ -23,9 +23,8 @@ const SCHOOL_INFO = {
   name: "সততা প্রি-ক্যাডেট স্কুল",
   address: "নলিন বাজার, গোপালপুর, টাঙ্গাইল",
   phone: "01718-813251",
-  email: "sototaprecadet@gmail.com",
   established: 2020,
-  examLabel: "৩য় সেমিস্টার পরীক্ষার ফলাফল-২০২৬"
+  examLabel: "বার্ষিক পরীক্ষার ফলাফল-২০২৬"
 };
 
 // ================================
@@ -36,7 +35,7 @@ const SCHOOL_INFO = {
 // প্রতি পরীক্ষায় শুধু SERIAL_EXAM_CODE বদলাবেন (যেমন ১ম সেমিস্টার 110, ২য় 120, ৩য় 130)
 // ================================
 const SERIAL_YEAR = "2026";
-const SERIAL_EXAM_CODE = "130";
+const SERIAL_EXAM_CODE = "120";
 
 // কোনো ক্লাসের কোড নিজে ঠিক করে দিতে চাইলে এখানে লিখুন (Sheet-এর ক্লাসের বানানে), নাহলে খালি রাখুন
 // যেমন: "Cadet Two": "CC22026120"
@@ -61,7 +60,7 @@ const PRINCIPAL_SIGN = "sign-principal.png";
 // ================================
 const TEACHER_SIGN_HEIGHT   = 34;  // শ্রেণি শিক্ষকের স্বাক্ষর (সাজেশন: 25 - 60)
 const PRINCIPAL_SIGN_HEIGHT = 34;  // অধ্যক্ষের স্বাক্ষর     (সাজেশন: 25 - 60)
-const QR_CODE_SIZE          = 58;  // QR কোড                 (সাজেশন: 45 - 100)
+const QR_CODE_SIZE          = 50;  // QR কোড                 (সাজেশন: 45 - 100)
 
 // ওয়েবসাইটের ঠিকানা — মার্কশিটের QR কোড এই লিংকে গিয়ে আসল ফলাফল দেখাবে
 const SITE_URL = "https://sototaprecadet.vercel.app";
@@ -73,7 +72,7 @@ const SERIAL_ROLL_DIGITS = 0;
 // স্কুলের লোগো — মার্কশিটের উপরে বাম পাশে দেখাবে (আর পেছনে হালকা জলছাপ হিসেবে)
 // "logo.png" নামে ফাইলটা index.html-এর পাশে রাখবেন
 // ================================
-const SCHOOL_LOGO = "logo-transparent.png";   // স্বচ্ছ ব্যাকগ্রাউন্ডের লোগো (মার্কশিট, প্রত্যয়নপত্র, সনদের জন্য)
+const SCHOOL_LOGO = "logo.png";
 
 // ================================
 // ফলাফল প্রকাশ — false = শুধু এডমিন দেখতে পারবে (URL-এর শেষে #admin দিয়ে লগইন করে)
@@ -200,35 +199,42 @@ const MERIT_POSITION_LIMIT = 99999; // সব শিক্ষার্থী
 // পরীক্ষার রুটিন
 // ================================
 const ROUTINE_INFO = {
-  title: "৩য় সেমিস্টার পরীক্ষা/২০২৬ইং-এর পরীক্ষার রুটিন",
+  title: "৩য় সেমিস্টার পরীক্ষা-২০২৬ইং-এর পরীক্ষার রুটিন",
   dates: [
-    { date: "৩/১২/২৬", day: "বৃহস্পতিবার" },
-    { date: "৫/১২/২৬", day: "শনিবার" },
-    { date: "৬/১২/২৬", day: "রবিবার" },
-    { date: "৭/১২/২৬", day: "সোমবার" },
-    { date: "৮/১২/২৬", day: "মঙ্গলবার" },
-    { date: "৯/১২/২৬", day: "বুধবার" },
-    { date: "১০/১২/২৬", day: "বৃহস্পতিবার" },
-    { date: "১২/১২/২৬", day: "শনিবার" },
-    { date: "১৩/১২/২৬", day: "রবিবার" },
-    { date: "১৪/১২/২৬", day: "সোমবার" }
+    { date: "১৬/৮/২৬", day: "রবিবার" },
+    { date: "১৭/৮/২৬", day: "সোমবার" },
+    { date: "১৮/৮/২৬", day: "মঙ্গলবার" },
+    { date: "১৯/৮/২৬", day: "বুধবার" },
+    { date: "২০/৮/২৬", day: "বৃহস্পতিবার" },
+    { date: "২২/৮/২৬", day: "শনিবার" },
+    { date: "২৩/৮/২৬", day: "রবিবার" },
+    { date: "২৪/৮/২৬", day: "সোমবার" },
+    { date: "২৫/৮/২৬", day: "মঙ্গলবার" },
+    { date: "২৭/৮/২৬", day: "বৃহস্পতিবার" }
   ],
   classes: [
-    { name: "প্লে", time: "৮:৩০টা", subjects: ["", "বাংলা", "", "ইংরেজি", "", "গণিত", "", "আরবি", "", "সা. জ্ঞান"] },
-    { name: "নার্সারী", time: "৮:৩০টা", subjects: ["", "বাংলা", "", "ইংরেজি", "", "গণিত", "কুরআন", "আরবি", "হাতের লিখা", "চিত্র+সা. জ্ঞান"] },
-    { name: "ক্যাডেট ওয়ান", time: "৮:৩০টা", subjects: ["", "বাংলা", "", "ইংরেজি", "", "গণিত", "হাতের লিখা", "আরবি+W.B.", "কুরআন", "চিত্র+সা. জ্ঞান"] },
-    { name: "ক্যাডেট টু", time: "১০:৩০টা", subjects: ["গণিত", "ইংরেজি ১ম", "ইংরেজি ২য়", "বাংলা-২য়+হা. লি.", "বাংলা ১ম", "কুরআন", "আরবি", "সা. জ্ঞান", "W.B.", "চিত্র"] },
-    { name: "ক্যাডেট থ্রী", time: "১০:৩০টা", subjects: ["গণিত", "ইংরেজি ১ম", "ইংরেজি ২য়", "বাংলা-২য়+হা. লি.", "বাংলা ১ম", "W.B.+সা.জ্ঞান", "কুরআন", "বাং. বিশ্ব পরি.", "ধর্ম", "বিজ্ঞান"] },
-    { name: "ক্যাডেট ফোর", time: "১০:৩০টা", subjects: ["গণিত", "ইংরেজি ১ম", "ইংরেজি ২য়", "বাংলা-২য়+হা. লি.", "বাংলা ১ম", "W.B.+সা.জ্ঞান", "ধর্ম", "কুরআন", "বাং. বিশ্ব পরি.", "বিজ্ঞান"] },
-    { name: "ক্যাডেট ফাইভ", time: "১০:৩০টা", subjects: ["গণিত", "ইংরেজি", "কুরআন", "হাতের লিখা", "বাংলা", "W.B.+সা.জ্ঞান", "ধর্ম", "বাং. বিশ্ব পরি.", "", "বিজ্ঞান"] }
+    { name: "প্লে", time: "৮:৩০টা",
+      subjects: ["", "", "English", "", "আরবি", "গণিত", "", "বাংলা", "", ""] },
+    { name: "নার্সারী", time: "৮:৩০টা",
+      subjects: ["কুরআন", "", "চিত্র + হা. লি.", "", "English", "গণিত", "আরবি", "সাঃ জ্ঞান", "বাংলা", ""] },
+    { name: "ওয়ান", time: "৮:৩০টা",
+      subjects: ["বাংলা", "", "চিত্র + হা. লি.", "", "English", "গণিত", "আরবি", "সাঃ জ্ঞান", "কুরআন+W.B.", ""] },
+    { name: "টু", time: "১০:৩০টা",
+      subjects: ["বাংলা-১ম", "বাংলা-২য়", "কুরআন", "English-1st", "English-2nd", "গণিত", "W.B.", "চিত্র + হা. লি.", "সাঃ জ্ঞান", ""] },
+    { name: "থ্রি", time: "১০:৩০টা",
+      subjects: ["বাংলা ১ম", "বাংলা-২য় হাতের লি.", "বাংলাদেশ ও বি. প.", "English 1st", "English 2nd", "গণিত", "কুরআন", "বিজ্ঞান", "ধর্ম", "W.B.+ সাঃ জ্ঞান"] },
+    { name: "ফোর", time: "১০:৩০টা",
+      subjects: ["বাংলা ১ম", "বাংলা-২য় হাতের লি.", "বাংলাদেশ ও বি. প.", "English 1st", "English 2nd", "গণিত", "ধর্ম", "কুরআন", "বিজ্ঞান", "W.B.+ সাঃ জ্ঞান"] },
+    { name: "ফাইভ", time: "১০:৩০টা",
+      subjects: ["বাংলা", "হাতের লি.", "বাংলাদেশ ও বি. প.", "English", "কুরআন", "গণিত", "ধর্ম", "বিজ্ঞান", "W.B.+ সাঃ জ্ঞান", ""] }
   ],
   rules: [
-    "৩০/১১/২৬ ইং সোমবারের মধ্যে ডিসেম্বর মাস সহ সকল বকেয়া পরিশোধ করে পরীক্ষার প্রবেশপত্র সংগ্রহ করতে হবে।",
+    "১৫/০৮/২৬ইং শনিবারের মধ্যেই আগস্ট মাস সহ সকল বকেয়া পরিশোধ করে পরীক্ষার প্রবেশপত্র সংগ্রহ করতে হবে।",
     "পরীক্ষা শুরুর কমপক্ষে ১৫ মিনিট পূর্বে নিজ নিজ আসন গ্রহণ করতে হবে।",
     "পরীক্ষা চলাকালীন প্রতিদিনই প্রবেশপত্র সাথে আনতে হবে।",
-    "পরীক্ষা হলে পরীক্ষার প্রয়োজনীয় উপকরণ ছাড়া অন্য কোন কিছুই সাথে আনা যাবে না। (প্রয়োজনীয় উপকরণঃ স্কেল, হার্ড বোর্ড, কলম, পেন্সিল, রাবার, জ্যামিতি বক্স, রং পেন্সিল বক্স)",
-    "পরীক্ষা হলে কোন শিক্ষার্থী অসৎ উপায় অবলম্বন করলে প্রতিষ্ঠান যেকোন কঠোর সিদ্ধান্ত গ্রহণ করবে।",
-    "পরীক্ষা কেন্দ্রের নির্দিষ্ট জায়গা ছাড়া পরীক্ষা কেন্দ্রের অন্য কোথাও অবস্থান করা বা চলাচল করা কঠোর ভাবে নিষিদ্ধ।"
+    "পরীক্ষার হলে পরীক্ষার প্রয়োজনীয় উপকরণ ছাড়া অন্য কোন কিছুই সাথে আনা যাবে না। (প্রয়োজনীয় উপকরণঃ হার্ড বোর্ড, কলম, পেন্সিল, কাটার, রাবার, স্কেল, জ্যামিতি বক্স, রং পেন্সিল বক্স)",
+    "পরীক্ষার হলে কোন শিক্ষার্থী অসৎ উপায় অবলম্বন করলে প্রতিষ্ঠান যেকোন কঠোর সিদ্ধান্ত গ্রহণ করবে।",
+    "পরীক্ষা কেন্দ্রের নির্দিষ্ট জায়গা ছাড়া অভিভাবকগণদের পরীক্ষা কেন্দ্রের অন্য কোথাও অবস্থান করা বা চলাচল করা কঠোর ভাবে নিষিদ্ধ।"
   ]
 };
 
@@ -237,23 +243,3 @@ const ROUTINE_INFO = {
 // ================================
 const USE_BENGALI_NUMBERS = false;
 const BENGALI_NUMBER_FONT = "hind-siliguri"; // এখন সব ফন্টই SolaimanLipi, এটা বদলানোর দরকার নেই
-
-
-// ================================
-// প্রত্যয়নপত্র ও সার্টিফিকেট (এডমিন প্যানেল থেকে তৈরি হয়)
-// CERT_CLASSES: কোন ক্লাসের জন্য চালু থাকবে => সেই ক্লাসের বাংলা নাম (শ্রেণি লেখার জন্য)
-//   বাম পাশে "ফাইভ", "Five", "FIVE", "5" যেভাবেই শীটে লেখা থাকুক, মিলে যাবে।
-//   নতুন ক্লাস চালু করতে এক লাইন যোগ করুন, যেমন: "ফোর": "চতুর্থ"
-// CERT_YEAR: শিক্ষাবর্ষ (শীটে "session" কলাম থাকলে সেটাই দেখাবে)
-// CERT_DATE: প্রদানের তারিখ — খালি ("") রাখলে প্রিন্টের দিনের তারিখ বসবে
-// সিরিয়াল: প্রিফিক্স + ক্লাস কোড + সাল + রোল (৩ ঘর), যেমন PT52026011 / CT52026011
-// মায়ের নাম, জন্ম তারিখ: শীটে "mother's name" ও "dob" কলাম থাকলে নিজে বসবে, না থাকলে
-//   ফাঁকা ডটেড লাইন থাকবে (প্রিন্টের পর কলম দিয়ে লিখে নেওয়া যাবে)
-// ================================
-const CERT_CLASSES = {
-  "ফাইভ": "পঞ্চম"
-};
-const CERT_YEAR = "2026";
-const CERT_DATE = "";
-const TESTIMONIAL_PREFIX = "PT";
-const CERTIFICATE_PREFIX = "CT";
