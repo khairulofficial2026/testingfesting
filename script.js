@@ -718,7 +718,7 @@ function handleVerifyLink(){
   goToPage("resultPage");
   fitReportsToA4(reportContainer);
 }
-viewRoutineBtn.addEventListener("click", () => { routineContainer.innerHTML = buildRoutineHTML(); goToPage("routinePage"); });
+viewRoutineBtn && viewRoutineBtn.addEventListener("click", () => { routineContainer.innerHTML = buildRoutineHTML(); goToPage("routinePage"); });
 routineBackBtn.addEventListener("click", () => goToPage("searchPage"));
 routinePrintBtn.addEventListener("click", () => window.print());
 adminBackBtn.addEventListener("click", () => { history.replaceState(null, "", location.pathname); goToPage("searchPage"); });
