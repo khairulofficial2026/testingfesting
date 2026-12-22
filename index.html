@@ -702,6 +702,22 @@
           <p class="home-subtitle-sm">📍 নলিন বাজার, গোপালপুর, টাঙ্গাইল</p>
           <p class="home-phone-sub">যোগাযোগ: 01718-813251</p>
           <div class="hero-divider"></div>
+          <div class="hero-slideshow" aria-label="স্কুলের ছবি">
+            <img src="slide1.jpg" class="hero-slide active" alt="সততা প্রি-ক্যাডেট স্কুল">
+            <img src="slide2.jpg" class="hero-slide" alt="সততা প্রি-ক্যাডেট স্কুল">
+            <img src="slide3.jpg" class="hero-slide" alt="সততা প্রি-ক্যাডেট স্কুল">
+            <img src="slide4.jpg" class="hero-slide" alt="সততা প্রি-ক্যাডেট স্কুল">
+            <img src="slide5.jpg" class="hero-slide" alt="সততা প্রি-ক্যাডেট স্কুল">
+            <img src="slide6.jpg" class="hero-slide" alt="সততা প্রি-ক্যাডেট স্কুল">
+          </div>
+          <style>
+          .hero-slideshow{position:relative;width:100%;max-width:560px;height:170px;margin:14px auto 4px;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+          .hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}
+          .hero-slide.active{opacity:1}
+          </style>
+          <script>
+          (function(){var s=document.querySelectorAll('.hero-slide'),i=0;if(s.length<2)return;setInterval(function(){s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active')},3500)})();
+          </script>
         </div>
       </div>
 
