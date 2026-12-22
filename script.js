@@ -469,7 +469,7 @@ function buildReportCardHTML(row){
       <div class="ms-footer">
         <div class="ms-qr">
           <img src="https://api.qrserver.com/v1/create-qr-code/?size=${Math.max(180, Math.round(sizeCfg().qr * 3))}x${Math.max(180, Math.round(sizeCfg().qr * 3))}&margin=0&data=${encodeURIComponent(getVerifyUrl(row))}" alt="QR">
-          <span>${bn ? "মার্কশিট যাচাই করতে কিউআর কোড স্ক্যান করুন" : "Scan the QR code to verify this mark sheet"}<br><small>${(typeof SITE_URL !== "undefined" && SITE_URL) || location.origin}</small></span>
+          <span>${bn ? "মার্কশিট যাচাই করতে কিউআর কোড স্ক্যান করুন" : "Scan the QR code to verify this mark sheet"}<br><small>${getVerifyUrl(row)}</small></span>
         </div>
         <span class="ms-issue">${issueTimestamp()}</span>
       </div>
