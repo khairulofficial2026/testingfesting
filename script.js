@@ -227,8 +227,8 @@ function getVerifyUrl(row){
   const base = (typeof SITE_URL !== "undefined" && SITE_URL) ? SITE_URL.replace(/\/+$/, "") : location.origin;
   const serial = getSerialNo(row);
   return serial
-    ? `${base}/?verify=${encodeURIComponent(serial)}`
-    : `${base}/?class=${encodeURIComponent(row["class"] || "")}&roll=${encodeURIComponent(row["roll"] || "")}`;
+    ? `${base}/portal.html?verify=${encodeURIComponent(serial)}`
+    : `${base}/portal.html?class=${encodeURIComponent(row["class"] || "")}&roll=${encodeURIComponent(row["roll"] || "")}`;
 }
 
 function getSubjectKeys(){ return Object.keys(SUBJECT_LABELS); }
