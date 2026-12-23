@@ -327,7 +327,7 @@ function calculateMeritForAllClasses(){
       const p = list[i - 1];
       const same = p && (p.failCount > 0) === (it.failCount > 0) &&
                    p.totalObtained === it.totalObtained && p.avgGPA === it.avgGPA;
-      const rank = same ? lastRank : i + 1;
+      const rank = same ? lastRank : lastRank + 1;
       lastRank = rank;
       map[it.row["roll"]] = { rank, avgGPA: it.avgGPA, merit: rank <= limit ? generateMeritLabel(rank) : null };
     });
