@@ -319,7 +319,9 @@ function calculateMeritForAllClasses(){
     list.sort((a, b) => {
       if((a.failCount > 0) !== (b.failCount > 0)) return a.failCount > 0 ? 1 : -1;
       if(b.avgGPA !== a.avgGPA) return b.avgGPA - a.avgGPA;
-      return b.totalObtained - a.totalObtained;
+      if(b.totalObtained !== a.totalObtained) return b.totalObtained - a.totalObtained;
+      const hw=x=>(x.items.find(i=>i.key==="hater lekha")||{}).total||0;
+      return hw(b)-hw(a);
     });
 
     const map = studentMeritData[norm(cls)] = {};
@@ -329,7 +331,8 @@ function calculateMeritForAllClasses(){
     ranked.forEach((it, i) => {
       const p = ranked[i - 1];
       const same = p && (p.failCount > 0) === (it.failCount > 0) &&
-                   p.totalObtained === it.totalObtained && p.avgGPA === it.avgGPA;
+                   p.totalObtained === it.totalObtained && p.avgGPA === it.avgGPA &&
+                   ((p.items.find(i=>i.key==="hater lekha")||{}).total||0)===((it.items.find(i=>i.key==="hater lekha")||{}).total||0);
       const rank = same ? lastRank : lastRank + 1;
       lastRank = rank;
       map[it.row["roll"]] = { rank, avgGPA: it.avgGPA, merit: rank <= limit ? generateMeritLabel(rank) : null };
