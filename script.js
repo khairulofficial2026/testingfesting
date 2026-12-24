@@ -318,8 +318,8 @@ function calculateMeritForAllClasses(){
 
     list.sort((a, b) => {
       if((a.failCount > 0) !== (b.failCount > 0)) return a.failCount > 0 ? 1 : -1;
-      if(b.totalObtained !== a.totalObtained) return b.totalObtained - a.totalObtained;
-      return b.avgGPA - a.avgGPA;
+      if(b.avgGPA !== a.avgGPA) return b.avgGPA - a.avgGPA;
+      return b.totalObtained - a.totalObtained;
     });
 
     const map = studentMeritData[norm(cls)] = {};
