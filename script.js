@@ -289,6 +289,7 @@ function computeStudent(row){
                  total: m.total, max: m.max, pct: m.pct, point: m.point, grade: m.grade, result: m.result });
   });
 
+  const noMarks = items.length === 0;
   // উপস্থিতি: নম্বর টোটালে ও পয়েন্ট GPA-তে যোগ হবে, কিন্তু ফেল করলেও পুরো রেজাল্ট FAILED হবে না
   const att = getCombinedAttendance(row);
   if(att){
@@ -300,7 +301,7 @@ function computeStudent(row){
                  result: pct >= 33 ? "PASS" : "FAIL" });
   }
 
-  return { items, totalObtained, totalMax, failCount, avgGPA: count ? totalPoints / count : 0 };
+  return { items, totalObtained, totalMax, failCount, noMarks, avgGPA: count ? totalPoints / count : 0 };
 }
 
 // ============ মেরিট ============
@@ -322,9 +323,11 @@ function calculateMeritForAllClasses(){
     });
 
     const map = studentMeritData[norm(cls)] = {};
+    list.forEach(it => { if(it.noMarks) map[it.row["roll"]] = { rank: null, avgGPA: it.avgGPA, merit: null }; });
+    const ranked = list.filter(it => !it.noMarks);
     let lastRank = 0;
-    list.forEach((it, i) => {
-      const p = list[i - 1];
+    ranked.forEach((it, i) => {
+      const p = ranked[i - 1];
       const same = p && (p.failCount > 0) === (it.failCount > 0) &&
                    p.totalObtained === it.totalObtained && p.avgGPA === it.avgGPA;
       const rank = same ? lastRank : lastRank + 1;
