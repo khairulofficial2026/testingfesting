@@ -283,6 +283,8 @@ function computeStudent(row){
   getSubjectKeys().forEach(key => {
     const m = getSubjectMarks(row, key);
     if(!m.hasAny) return;
+    // Hindu student der Arabic/Quran marksheet e dekhabe na (number 0/faka thakle bad)
+    if((key === "arabic" || key === "quran") && m.obtained === 0 && m.mt2 === 0 && m.total === 0) return;
     if(m.result === "FAIL") failCount++;
     totalObtained += m.total; totalMax += m.max; totalPoints += m.point; count++;
     items.push({ key, label: SUBJECT_LABELS[key] || key, mt2: m.hasMt2 ? m.mt2 : null, sem: m.obtained,
